@@ -1,0 +1,18 @@
+# South Dublin Centre for Counselling and Therapy
+
+> South Dublin Centre for Counselling and Therapy provides counselling and psychotherapy for individuals and couples in Rathfarnham, Dublin, and online.
+
+The centre offers support with a range of concerns, including anxiety, depression, relationship difficulties, bereavement, trauma and personal development. Jenny Sinnott is a humanistic and integrative psychotherapist and an accredited member of IACP and IAHIP.
+
+## Site information
+
+- [Services](https://sdcct.ie/#Services): Counselling and psychotherapy for individuals and couples, including the issues supported.
+- [Psychotherapist](https://sdcct.ie/#Psychotherapists): Information about Jenny Sinnott and her approach.
+- [Location](https://sdcct.ie/#Location): Rathfarnham Medical Centre, 4 Glendoher Road, Rathfarnham, Dublin 16, D16W726.
+- [Contact](https://sdcct.ie/#Contact): Phone and email details for getting in touch.
+- [Frequently asked questions](https://sdcct.ie/#FAQ): Session length, online therapy, fees, confidentiality and cancellations.
+- [Privacy policy](https://sdcct.ie/privacy/): How personal information is handled.
+
+## Optional
+
+- [XML sitemap](https://sdcct.ie/sitemap.xml): Canonical pages on this site.
